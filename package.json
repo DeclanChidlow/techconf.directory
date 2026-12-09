@@ -2,10 +2,10 @@
 	"name": "techconf-directory",
 	"type": "module",
 	"dependencies": {
-		"@weborigami/origami": "^0.7.1"
+		"@weborigami/origami": "^0.7.7"
 	},
 	"scripts": {
 		"dev": "ori debug2 src/site.ori",
-		"build": "ori copy src/site.ori, clear files:build"
+		"build": "ori copy src/site.ori, clear build/"
 	}
 }
