@@ -3,6 +3,7 @@ title: About
 description: TechConf.Dirctory is a site listing technology conferences of all types and varieties. This page details information about the directory, its goals, and why it exists.
 og_description: Information about what TechConf.Directory is.
 canonical: /about
+image: /assets/og/about.webp
 ---
 
 <div class="readable">

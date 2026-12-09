@@ -1,22 +1,72 @@
 {
-	assets
+	(conferences) = Tree.cache(Tree.map(conferences_data.ori, {
+		value: (conference) => Origami.yamlParse(conference)
+	}))
+	(speakers) = Tree.cache(Tree.map(speakers_data.ori, {
+		value: (speaker) => Origami.yamlParse(speaker)
+	}))
+	(page_meta) = {
+		index: pages/index.ori(conferences_data.ori, speakers_data.ori)
+		about: Origami.mdHtml(pages/about.ori.md)
+		docs: Origami.mdHtml(pages/docs.ori.md)
+		conferences: pages/conferences.ori(conferences_data.ori)
+		speakers: pages/speakers.ori(speakers_data.ori)
+	}
+	(collection_cards) = {
+		"index.html": {
+			title: page_meta.index/og_title || page_meta.index/title
+			description: page_meta.index/og_description || page_meta.index/description
+			brand: false
+		}
+		"about.html": {
+			title: page_meta.about/og_title || page_meta.about/title
+			description: page_meta.about/og_description || page_meta.about/description
+		}
+		"docs.html": {
+			title: page_meta.docs/og_title || page_meta.docs/title
+			description: page_meta.docs/og_description || page_meta.docs/description
+		}
+		"conferences.html": {
+			title: page_meta.conferences/og_title || page_meta.conferences/title
+			description: page_meta.conferences/og_description || page_meta.conferences/description
+		}
+		"speakers.html": {
+			title: page_meta.speakers/og_title || page_meta.speakers/title
+			description: page_meta.speakers/og_description || page_meta.speakers/description
+		}
+	}
+	(og_cards) = Tree.deepMerge(
+		Tree.mapExtension(collection_cards, ".html→.webp", {
+			value: (card) => functions/og/collection-card.js(card)
+		}),
+		{
+			conferences/ = Tree.mapExtension(conferences, ".yaml→.webp", {
+				value: (conference) => functions/og/conference-card.js(conference)
+			})
+			speakers/ = Tree.mapExtension(speakers, ".yaml→.webp", {
+				value: (speaker) => functions/og/speaker-card.js(speaker)
+			})
+		}
+	)
+
+	assets/ = Tree.deepMerge(./assets, {
+		og/ = og_cards
+	})
 	robots.txt
 
-	index.html = pages/index.ori(conferences_data.ori, speakers_data.ori)
-
-	...Tree.mapExtension(pages, ".ori.md→.html", {
-		value: (path) => main_template.ori(Origami.mdHtml(path))
-	})
+	index.html = main_template.ori(page_meta.index)
+	about.html = main_template.ori(page_meta.about)
+	docs.html = main_template.ori(page_meta.docs)
 
 	conferences/ = {
-		index.html = pages/conferences.ori(conferences_data.ori)
+		index.html = main_template.ori(page_meta.conferences)
 		...Tree.mapExtension(conferences_data.ori, ".yaml->.html", {
 			value: (conference, filename) => conference_template.ori({ ...conference, slug: filename.replace(/\.yaml$/, "") })
 		})
 	}
 
 	speakers/ = {
-		index.html = pages/speakers.ori(speakers_data.ori)
+		index.html = main_template.ori(page_meta.speakers)
 		...Tree.mapExtension(speakers_data.ori, ".yaml->.html", {
 			value: speaker_template.ori
 		})

@@ -6,6 +6,7 @@
       "name": "techconf-directory",
       "dependencies": {
         "@weborigami/origami": "^0.7.7",
+        "sharp": "^0.35.5",
       },
     },
   },

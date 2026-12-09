@@ -17,16 +17,18 @@
 
 		<link rel="preload" href="/assets/typefaces/texturina.woff2" as="font" type="font/woff2">
 
-		<meta property="og:title" content="${ page/title }">
-		${ page/description ? `
-			<meta name="description" content="${ page/description}">
+		<meta property="og:title" content="${ page/og_title || page/title }">
+		${ page/description || page/og_description ? `
+			${ page/description ? `<meta name="description" content="${ page/description }">` : '' }
 			<meta property="og:description" content="${ page/og_description || page/description }">
 		` : '' }
 
 		<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 
-		<meta property="og:image" content="https://techconf.directory/assets/og-image.webp">
-		<meta property="og:image:alt" content="Text reading 'TechConf.Directory. Find your next tech conference.' on a grainy gradient background.">
+		<meta property="og:image" content="https://techconf.directory${ page.image || '/assets/og/index.webp' }">
+		<meta property="og:image:type" content="image/webp">
+		<meta property="og:image:width" content="1200">
+		<meta property="og:image:height" content="630">
 
 		${ page/canonical !== undefined ? `
 			<link rel="canonical" href="https://techconf.directory${ page/canonical }">

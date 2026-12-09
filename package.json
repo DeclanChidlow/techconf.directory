@@ -2,7 +2,8 @@
 	"name": "techconf-directory",
 	"type": "module",
 	"dependencies": {
-		"@weborigami/origami": "^0.7.7"
+		"@weborigami/origami": "^0.7.7",
+		"sharp": "^0.35.5"
 	},
 	"scripts": {
 		"dev": "ori debug2 src/site.ori",

@@ -1,7 +1,9 @@
-(conferences) => main_template.ori({
+(conferences) => ({
 	title: "Upcoming Conferences"
+	og_description: "All of them. Every single one*."
 	canonical: "/conferences"
 	stylesheet: "pages/conferences.css"
+	image: "/assets/og/conferences.webp"
 
 	_body: `
 	<header>
@@ -55,11 +57,11 @@
 	</form>
 
     <ol>
-		${ Tree.map(conferences, (conference, filename) => Tree.size(Tree.filter(conference.events, (event) => Date.parse(event.dates.end) >= Date.now())) > 0 ? `
+		${ Tree.map(conferences, (conference, filename) => Tree.size(Tree.filter(conference.events, (event) => Date.parse(event.dates.end || event.dates.start) >= Date.now())) > 0 ? `
 			<li>
 				<h2><a href="/conferences/${ Origami.basename(filename) }">${ conference.title }</a></h2>
 				<ul>
-					${ Tree.map(Tree.filter(conference.events, (event) => Date.parse(event.dates.end) >= Date.now()), (event, year) => `
+					${ Tree.map(Tree.filter(conference.events, (event) => Date.parse(event.dates.end || event.dates.start) >= Date.now()), (event, year) => `
 						<li>
 							<p>${ functions/pretty-date.js(event.dates.start) } ${ event.dates.end ? `to ${ functions/pretty-date.js(event.dates.end) }` : '' }</p>
 							${ event.location ? `<p>${ event.location.city }, ${ new Intl.DisplayNames(["en"], { type: "region" }).of(event.location.country) }</p>` : '' }

@@ -2,6 +2,7 @@
 	title: conference.title
 	canonical: `/conferences/${ conference.slug }`
 	stylesheet: "pages/conferences-individual.css"
+	image: `/assets/og/conferences/${ conference.slug }.webp`
 
 	_body: `
 	<article>

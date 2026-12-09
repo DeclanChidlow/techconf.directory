@@ -2,6 +2,7 @@
 	title: speaker.name
 	canonical: `/speakers/${ Origami.slug(speaker.name) }`
 	stylesheet: "pages/speakers-individual.css"
+	image: `/assets/og/speakers/${ Origami.slug(speaker.name) }.webp`
 
 	_body: ` 
 	<article>

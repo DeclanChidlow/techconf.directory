@@ -1,9 +1,10 @@
-(speakers) => main_template.ori({
+(speakers) => ({
 	title: "Tech Conference Speakers"
 	description: "Individuals who have spoken or are actively speaking at conferences."
 	og_description: "People fit to speak at your next event."
 	canonical: "/speakers"
 	stylesheet: "pages/speakers.css"
+	image: "/assets/og/speakers.webp"
 
 	_body: `
 	<header>

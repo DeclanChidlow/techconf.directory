@@ -1,8 +1,11 @@
-(conferences, speakers) => main_template.ori({
+(conferences, speakers) => ({
 	title: "TechConf.Directory - An index of technology conferences and speakers"
+	og_title: "TechConf.Directory"
 	description: "TechConf.Directory lists technology conferences of all varieties and technology speakers. You can filter and explore a range of conferences to find what suits you and your criteria. You can also discover speakers suited to present at your next event."
+	og_description: "Find your next tech conference."
 	stylesheet: "pages/index.css"
 	canonical: ""
+	image: "/assets/og/index.webp"
 
 	_body: `
 	<header>

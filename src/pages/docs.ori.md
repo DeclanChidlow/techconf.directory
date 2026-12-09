@@ -4,6 +4,7 @@ description: Documentation of TechConf.Directory's full API containing informati
 og_description: Full documentation of TechConf.Directory's open API
 canonical: /docs
 stylesheet: "pages/docs.css"
+image: /assets/og/docs.webp
 ---
 
 <div class="readable">
