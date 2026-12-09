@@ -105,5 +105,4 @@ export const COLOURS = {
 	text: black.hex,
 	muted: mixHex(black.hex, white.hex, 0.68),
 	accent: red.hex,
-	rule: black.hex,
 };

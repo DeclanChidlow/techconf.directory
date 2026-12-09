@@ -15,10 +15,9 @@ export const TITLE_MAX_HEIGHT = 220;
 export const HEADING_FAMILY = "Texturina";
 export const BODY_FAMILY = "sans-serif";
 
-// Static WOFF2 instance bundled with the renderer so Pango loads it proper in CD.
-const FONT = fileURLToPath(new URL("./Texturina-Bold.woff2", import.meta.url));
+// Static TTF instance bundled with the renderer so Pango loads it proper in CD.
+const FONT = fileURLToPath(new URL("./Texturina-Bold.ttf", import.meta.url));
 const BASE_WEIGHT = 400;
-const FRAME_INSET = 12;
 const DIVIDER_WIDTH = 140;
 const DIVIDER_HEIGHT = 2;
 const DIVIDER_GAP = 24;
@@ -38,8 +37,7 @@ function background() {
 async function renderBackground() {
 	const svg = `
 		<svg width="${WIDTH}" height="${HEIGHT}">
-			<rect width="${WIDTH}" height="${HEIGHT}" fill="${COLOURS.rule}"/>
-			<rect x="${FRAME_INSET}" y="${FRAME_INSET}" width="${WIDTH - FRAME_INSET * 2}" height="${HEIGHT - FRAME_INSET * 2}" fill="${COLOURS.background}"/>
+			<rect width="${WIDTH}" height="${HEIGHT}" fill="${COLOURS.background}"/>
 		</svg>
 	`;
 	return sharp(Buffer.from(svg)).png().toBuffer();
