@@ -15,7 +15,8 @@ export const TITLE_MAX_HEIGHT = 220;
 export const HEADING_FAMILY = "Texturina";
 export const BODY_FAMILY = "sans-serif";
 
-const FONT = fileURLToPath(new URL("../../assets/typefaces/texturina.woff2", import.meta.url));
+// Static WOFF2 instance bundled with the renderer so Pango loads it proper in CD.
+const FONT = fileURLToPath(new URL("./Texturina-Bold.woff2", import.meta.url));
 const BASE_WEIGHT = 400;
 const FRAME_INSET = 12;
 const DIVIDER_WIDTH = 140;
