@@ -13,3 +13,11 @@ events:
     location:
       country: DE
       city: Mainz
+  2027:
+    dates:
+      start: 2027-05-10
+      end: 2027-05-14
+    format: hybrid
+    location:
+      country: DE
+      city: Mainz

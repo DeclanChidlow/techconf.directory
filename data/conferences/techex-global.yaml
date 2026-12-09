@@ -1,0 +1,15 @@
+title: TechEx Global
+website: techexevent.com/global
+tags:
+  - data
+  - iot
+  - cybersecurity
+events:
+  2027:
+    dates:
+      start: 2027-02-03
+      end: 2027-02-04
+    format: in-person
+    location:
+      country: GB
+      city: London

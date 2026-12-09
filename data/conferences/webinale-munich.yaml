@@ -1,0 +1,16 @@
+title: Webinale Munich
+website: webinale.com/munich
+socials:
+  bluesky: webinale.bsky.social
+tags:
+  - javascript
+  - ux
+events:
+  2027:
+    dates:
+      start: 2027-11-15
+      end: 2027-11-19
+    format: hybrid
+    location:
+      country: DE
+      city: Munich

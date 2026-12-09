@@ -1,0 +1,15 @@
+title: JavaLand
+website: www.javaland.eu
+tags:
+  - devops
+  - java
+  - javascript
+events:
+  2027:
+    dates:
+      start: 2027-03-01
+      end: 2027-03-03
+    format: hybrid
+    location:
+      country: DE
+      city: Rust

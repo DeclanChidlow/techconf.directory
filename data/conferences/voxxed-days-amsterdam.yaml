@@ -1,0 +1,17 @@
+title: Voxxed Days Amsterdam
+website: amsterdam.voxxeddays.com
+socials:
+  bluesky: amsterdam.voxxeddays.com
+tags:
+  - data
+  - java
+  - kotlin
+events:
+  2027:
+    dates:
+      start: 2027-03-31
+      end: 2027-04-01
+    format: in-person
+    location:
+      country: NL
+      city: Amsterdam

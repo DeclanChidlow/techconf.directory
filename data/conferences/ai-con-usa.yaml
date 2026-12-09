@@ -1,0 +1,16 @@
+title: AI Con USA
+website: aiconusa.techwell.com
+tags:
+  - data
+  - leadership
+  - sre
+  - ai
+events:
+  2027:
+    dates:
+      start: 2027-06-06
+      end: 2027-06-11
+    format: hybrid
+    location:
+      country: US
+      city: Seattle

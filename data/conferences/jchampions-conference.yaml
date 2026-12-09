@@ -1,0 +1,10 @@
+title: JChampions Conference
+website: jchampionsconf.com
+tags:
+  - java
+events:
+  2027:
+    dates:
+      start: 2027-01-21
+      end: 2027-01-26
+    format: virtual

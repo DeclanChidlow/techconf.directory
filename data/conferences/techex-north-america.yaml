@@ -1,0 +1,13 @@
+title: TechEx North America
+website: techexevent.com/northamerica
+tags:
+  - general
+events:
+  2027:
+    dates:
+      start: 2027-06-16
+      end: 2027-06-17
+    format: in-person
+    location:
+      country: US
+      city: San Jose

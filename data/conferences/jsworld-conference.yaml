@@ -1,0 +1,12 @@
+title: JSWorld Conference
+website: www.jsworldconference.com
+tags:
+  - javascript
+events:
+  2027:
+    dates:
+      start: 2027-03-12
+    format: hybrid
+    location:
+      country: NL
+      city: Amsterdam

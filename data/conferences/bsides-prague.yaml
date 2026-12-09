@@ -1,0 +1,16 @@
+title: BSides Prague
+website: bsidesprg.cz
+socials:
+  fediverse: infosec.exchange/@bsidesprg
+tags:
+  - cybersecurity
+events:
+  2027:
+    dates:
+      start: 2027-04-07
+      end: 2027-04-08
+    format: in-person
+    location:
+      country: CZ
+      city: Prague
+    cfp_open: true

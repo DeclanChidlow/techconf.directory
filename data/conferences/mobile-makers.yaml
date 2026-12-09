@@ -1,0 +1,15 @@
+title: Mobile Makers
+website: mobilemakers.fr/en
+tags:
+  - android
+  - kotlin
+  - ux
+events:
+  2027:
+    dates:
+      start: 2027-04-30
+    format: in-person
+    location:
+      country: FR
+      city: Paris
+    cfp_open: true

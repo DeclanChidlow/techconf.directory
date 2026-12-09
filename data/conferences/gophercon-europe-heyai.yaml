@@ -1,0 +1,17 @@
+title: GopherCon Europe + HeyAI
+website: www.gophercon.eu
+socials:
+  bluesky: gopherconeu.bsky.social
+tags:
+  - data
+  - devops
+  - golang
+events:
+  2027:
+    dates:
+      start: 2027-06-14
+      end: 2027-06-17
+    format: in-person
+    location:
+      country: DE
+      city: Berlin

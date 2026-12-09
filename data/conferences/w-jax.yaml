@@ -1,0 +1,15 @@
+title: W-JAX
+website: jax.de/muenchen
+socials:
+  bluesky: jaxkonferenz.bsky.social
+tags:
+  - java
+events:
+  2027:
+    dates:
+      start: 2027-11-08
+      end: 2027-11-12
+    format: hybrid
+    location:
+      country: DE
+      city: Munich

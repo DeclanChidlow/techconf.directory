@@ -1,0 +1,17 @@
+title: SciPy India
+website: scipy.in/2026
+socials:
+  bluesky: scipy.in
+tags:
+  - data
+  - open-source
+  - python
+events:
+  2026:
+    dates:
+      start: 2026-12-19
+      end: 2026-12-20
+    format: in-person
+    location:
+      country: IN
+      city: Chennai

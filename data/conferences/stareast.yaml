@@ -11,3 +11,11 @@ events:
     location:
       country: US
       city: Orlando
+  2027:
+    dates:
+      start: 2027-04-25
+      end: 2027-04-30
+    format: hybrid
+    location:
+      country: US
+      city: Orlando

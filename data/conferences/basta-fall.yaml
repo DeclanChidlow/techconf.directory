@@ -1,0 +1,17 @@
+title: BASTA! Fall
+website: basta.net/mainz
+socials:
+  bluesky: bastacon.bsky.social
+tags:
+  - data
+  - devops
+  - dotnet
+events:
+  2027:
+    dates:
+      start: 2027-09-27
+      end: 2027-10-01
+    format: hybrid
+    location:
+      country: DE
+      city: Mainz

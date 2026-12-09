@@ -5,6 +5,7 @@ socials:
 tags:
   - android
   - ios
+  - ux
 events:
   2026:
     dates:
@@ -14,3 +15,12 @@ events:
     location:
       country: NL
       city: Amsterdam
+  2027:
+    dates:
+      start: 2027-03-16
+      end: 2027-03-18
+    format: in-person
+    location:
+      country: NL
+      city: Amsterdam
+    cfp_open: true

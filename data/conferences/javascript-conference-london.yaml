@@ -1,5 +1,7 @@
 title: JavaScript Conference London
 website: javascript-conference.com/london
+socials:
+  bluesky: javascriptcon.bsky.social
 tags:
   - javascript
 events:
@@ -8,6 +10,14 @@ events:
       start: 2026-05-11
       end: 2026-05-15
     format: in-person
+    location:
+      country: GB
+      city: London
+  2027:
+    dates:
+      start: 2027-06-07
+      end: 2027-06-11
+    format: hybrid
     location:
       country: GB
       city: London

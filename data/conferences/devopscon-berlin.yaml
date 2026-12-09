@@ -1,13 +1,25 @@
 title: DevOpsCon Berlin
 website: devopscon.io/berlin
+socials:
+  bluesky: devopscon.bsky.social
 tags:
   - devops
+  - data
+  - sre
 events:
   2026:
     dates:
       start: 2026-06-15
       end: 2026-06-19
     format: in-person
+    location:
+      country: DE
+      city: Berlin
+  2027:
+    dates:
+      start: 2027-06-14
+      end: 2027-06-18
+    format: hybrid
     location:
       country: DE
       city: Berlin

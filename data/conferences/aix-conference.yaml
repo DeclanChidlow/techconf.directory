@@ -1,0 +1,16 @@
+title: AiX Conference
+website: aixconf.co.uk
+socials:
+  bluesky: aixconf.co.uk
+tags:
+  - data
+  - ux
+  - ai
+events:
+  2027:
+    dates:
+      start: 2027-04-21
+    format: in-person
+    location:
+      country: GB
+      city: Newcastle upon Tyne

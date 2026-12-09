@@ -1,0 +1,15 @@
+title: PyCascades
+website: 2027.pycascades.com
+socials:
+  fediverse: hachyderm.io/@pycascades
+tags:
+  - python
+events:
+  2027:
+    dates:
+      start: 2027-03-20
+      end: 2027-03-21
+    format: hybrid
+    location:
+      country: US
+      city: Seattle

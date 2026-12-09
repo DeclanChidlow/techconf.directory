@@ -3,11 +3,20 @@ website: conference.ctocraft.com
 tags:
   - networking
   - leadership
+  - general
 events:
   2026:
     dates:
       start: 2026-03-09
       end: 2026-03-11
+    format: in-person
+    location:
+      country: GB
+      city: London
+  2027:
+    dates:
+      start: 2027-03-15
+      end: 2027-03-17
     format: in-person
     location:
       country: GB

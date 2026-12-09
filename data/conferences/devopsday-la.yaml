@@ -1,0 +1,12 @@
+title: DevOpsDay LA
+website: devopsdays.org/events/2027-los-angeles
+tags:
+  - devops
+events:
+  2027:
+    dates:
+      start: 2027-04-02
+    format: in-person
+    location:
+      country: US
+      city: Pasadena

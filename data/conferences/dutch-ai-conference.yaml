@@ -1,5 +1,7 @@
 title: Dutch AI Conference
 website: aiconference.nl
+socials:
+  fediverse: mastodon.social/@dutchaicon
 tags:
   - data
   - ai
@@ -12,3 +14,12 @@ events:
     location:
       country: NL
       city: Amsterdam
+  2027:
+    dates:
+      start: 2027-03-16
+      end: 2027-03-18
+    format: in-person
+    location:
+      country: NL
+      city: Amsterdam
+    cfp_open: true

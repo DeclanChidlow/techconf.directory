@@ -11,3 +11,11 @@ events:
     location:
       country: DE
       city: Berlin
+  2027:
+    dates:
+      start: 2027-06-14
+      end: 2027-06-18
+    format: hybrid
+    location:
+      country: DE
+      city: Berlin

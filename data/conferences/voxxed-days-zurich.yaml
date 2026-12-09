@@ -1,0 +1,15 @@
+title: Voxxed Days Zürich
+website: vdz27.voxxeddays.ch
+socials:
+  bluesky: voxxedzurich.bsky.social
+  fediverse: mastodon.social/@voxxedzurich
+tags:
+  - general
+events:
+  2027:
+    dates:
+      start: 2027-03-09
+    format: in-person
+    location:
+      country: CH
+      city: Zurich

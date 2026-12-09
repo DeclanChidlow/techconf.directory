@@ -1,0 +1,19 @@
+title: AI in Production
+website: ai-in-production.jumpingrivers.com
+socials:
+  bluesky: jumpingrivers.com
+  fediverse: fosstodon.org/@jumpingrivers
+tags:
+  - data
+  - python
+  - ai
+events:
+  2027:
+    dates:
+      start: 2027-06-10
+      end: 2027-06-11
+    format: in-person
+    location:
+      country: GB
+      city: Newcastle upon Tyne
+    cfp_open: true

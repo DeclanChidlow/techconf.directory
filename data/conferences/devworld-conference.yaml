@@ -13,3 +13,11 @@ events:
     location:
       country: NL
       city: Amsterdam
+  2027:
+    dates:
+      start: 2027-06-03
+      end: 2027-06-04
+    format: hybrid
+    location:
+      country: NL
+      city: Amsterdam

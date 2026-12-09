@@ -1,0 +1,13 @@
+title: ELC Conference
+website: www.elc-conference.io
+tags:
+  - leadership
+events:
+  2027:
+    dates:
+      start: 2027-04-22
+    format: in-person
+    location:
+      country: CZ
+      city: Prague
+    cfp_open: true

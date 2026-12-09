@@ -1,0 +1,16 @@
+title: ARCtic Conference
+website: arcticonference.com
+socials:
+  fediverse: mastodon.social/@ARCticConference
+tags:
+  - ios
+  - ux
+events:
+  2027:
+    dates:
+      start: 2027-02-02
+      end: 2027-02-04
+    format: in-person
+    location:
+      country: FI
+      city: Oulu

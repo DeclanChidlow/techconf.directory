@@ -5,11 +5,20 @@ socials:
   fediverse: social.linux.pizza/@socallinuxexpo
 tags:
   - open-source
+  - networking
 events:
   2026:
     dates:
       start: 2026-03-05
       end: 2026-03-08
+    format: in-person
+    location:
+      country: US
+      city: Pasadena
+  2027:
+    dates:
+      start: 2027-04-01
+      end: 2027-04-04
     format: in-person
     location:
       country: US

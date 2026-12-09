@@ -2,11 +2,20 @@ title: Java Day Istanbul
 website: www.javaday.istanbul
 tags:
   - java
+  - data
+  - open-source
 events:
   2026:
     dates:
       start: 2026-04-18
       end: 2026-04-18
+    format: in-person
+    location:
+      country: TR
+      city: Istanbul
+  2027:
+    dates:
+      start: 2027-04-17
     format: in-person
     location:
       country: TR

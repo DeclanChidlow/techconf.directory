@@ -3,12 +3,21 @@ website: vibekode.it
 tags:
   - data
   - ai
+  - general
 events:
   2026:
     dates:
       start: 2026-06-23
       end: 2026-06-26
     format: in-person
+    location:
+      country: DE
+      city: Munich
+  2027:
+    dates:
+      start: 2027-06-21
+      end: 2027-06-25
+    format: hybrid
     location:
       country: DE
       city: Munich

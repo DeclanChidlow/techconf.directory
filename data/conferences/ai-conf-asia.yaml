@@ -1,0 +1,14 @@
+title: AI Conf Asia
+website: aiconf.asia
+tags:
+  - data
+  - ai
+events:
+  2027:
+    dates:
+      start: 2027-01-09
+      end: 2027-01-10
+    format: in-person
+    location:
+      country: NP
+      city: Kathmandu

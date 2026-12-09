@@ -1,0 +1,14 @@
+title: SunSecCon
+website: www.sunseccon.org/2027
+tags:
+  - cybersecurity
+events:
+  2027:
+    dates:
+      start: 2027-04-01
+      end: 2027-04-02
+    format: in-person
+    location:
+      country: US
+      city: Pasadena
+    cfp_open: true

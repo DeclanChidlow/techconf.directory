@@ -1,0 +1,15 @@
+title: JAX London
+website: jaxlondon.com
+socials:
+  bluesky: jaxlondonuk.bsky.social
+tags:
+  - java
+events:
+  2027:
+    dates:
+      start: 2027-10-04
+      end: 2027-10-08
+    format: hybrid
+    location:
+      country: GB
+      city: London

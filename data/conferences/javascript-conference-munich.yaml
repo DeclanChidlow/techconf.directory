@@ -1,0 +1,15 @@
+title: JavaScript Conference Munich
+website: javascript-conference.com/muenchen
+socials:
+  bluesky: javascriptcon.bsky.social
+tags:
+  - javascript
+events:
+  2027:
+    dates:
+      start: 2027-11-15
+      end: 2027-11-19
+    format: hybrid
+    location:
+      country: DE
+      city: Munich

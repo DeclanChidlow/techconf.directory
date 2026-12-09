@@ -1,0 +1,13 @@
+title: ChurConf
+website: kr.churconf.com
+tags:
+  - java
+events:
+  2027:
+    dates:
+      start: 2027-04-03
+    format: in-person
+    location:
+      country: KR
+      city: Seoul
+    cfp_open: true

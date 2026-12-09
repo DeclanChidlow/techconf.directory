@@ -8,3 +8,8 @@ events:
       start: 2026-02-24
       end: 2026-02-25
     format: virtual
+  2027:
+    dates:
+      start: 2027-02-23
+      end: 2027-02-24
+    format: virtual

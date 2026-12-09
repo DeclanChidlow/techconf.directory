@@ -4,12 +4,21 @@ socials:
   bluesky: devopscon.bluesky
 tags:
   - devops
+  - sre
 events:
   2026:
     dates:
       start: 2026-06-01
       end: 2026-06-05
     format: in-person
+    location:
+      country: US
+      city: San Diego
+  2027:
+    dates:
+      start: 2027-05-24
+      end: 2027-05-28
+    format: hybrid
     location:
       country: US
       city: San Diego

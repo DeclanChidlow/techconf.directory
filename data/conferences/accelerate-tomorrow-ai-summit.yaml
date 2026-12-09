@@ -1,0 +1,16 @@
+title: Accelerate Tomorrow AI Summit
+website: www.acceleratetomorrow.com
+tags:
+  - api
+  - data
+  - ai
+events:
+  2027:
+    dates:
+      start: 2027-06-15
+      end: 2027-06-16
+    format: in-person
+    location:
+      country: DE
+      city: Berlin
+    cfp_open: true

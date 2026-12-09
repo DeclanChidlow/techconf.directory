@@ -6,12 +6,22 @@ tags:
   - dotnet
   - ai
   - web development
+  - data
+  - devops
 events:
   2026:
     dates:
       start: 2026-03-02
       end: 2026-03-06
     format: in-person
+    location:
+      country: DE
+      city: Frankfurt
+  2027:
+    dates:
+      start: 2027-03-01
+      end: 2027-03-05
+    format: hybrid
     location:
       country: DE
       city: Frankfurt

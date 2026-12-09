@@ -13,3 +13,12 @@ events:
     location:
       country: NL
       city: Amsterdam
+  2027:
+    dates:
+      start: 2027-05-21
+      end: 2027-05-25
+    format: in-person
+    location:
+      country: NL
+      city: Amsterdam
+    cfp_open: true

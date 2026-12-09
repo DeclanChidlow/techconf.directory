@@ -1,13 +1,25 @@
 title: API Conference
 website: apiconference.net/london
+socials:
+  bluesky: apiconference.bsky.social
 tags:
   - api
+  - data
+  - devops
 events:
   2026:
     dates:
       start: 2026-05-11
       end: 2026-05-15
     format: in-person
+    location:
+      country: GB
+      city: London
+  2027:
+    dates:
+      start: 2027-06-07
+      end: 2027-06-11
+    format: hybrid
     location:
       country: GB
       city: London

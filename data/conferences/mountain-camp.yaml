@@ -1,0 +1,18 @@
+title: Mountain Camp
+website: drupalmountaincamp.ch
+socials:
+  bluesky: drupal.ch
+  fediverse: drupal.community/@mountaincampch
+tags:
+  - data
+  - open-source
+  - php
+events:
+  2027:
+    dates:
+      start: 2027-03-02
+      end: 2027-03-04
+    format: in-person
+    location:
+      country: CH
+      city: Davos

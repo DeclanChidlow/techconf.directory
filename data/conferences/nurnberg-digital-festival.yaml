@@ -1,0 +1,13 @@
+title: Nürnberg Digital Festival
+website: nuernberg.digital/de
+tags:
+  - general
+events:
+  2027:
+    dates:
+      start: 2027-06-14
+      end: 2027-06-24
+    format: hybrid
+    location:
+      country: DE
+      city: Nuremberg
