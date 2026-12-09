@@ -1,8 +1,8 @@
 {
-	(conferences) = Tree.cache(Tree.map(conferences_data.ori, {
+	(parsed_conferences) = Tree.cache(Tree.map(conferences_data.ori, {
 		value: (conference) => Origami.yamlParse(conference)
 	}))
-	(speakers) = Tree.cache(Tree.map(speakers_data.ori, {
+	(parsed_speakers) = Tree.cache(Tree.map(speakers_data.ori, {
 		value: (speaker) => Origami.yamlParse(speaker)
 	}))
 	(page_meta) = {
@@ -40,10 +40,10 @@
 			value: (card) => functions/og/collection-card.js(card)
 		}),
 		{
-			conferences/ = Tree.mapExtension(conferences, ".yaml→.webp", {
+			conferences/ = Tree.mapExtension(parsed_conferences, ".yaml→.webp", {
 				value: (conference) => functions/og/conference-card.js(conference)
 			})
-			speakers/ = Tree.mapExtension(speakers, ".yaml→.webp", {
+			speakers/ = Tree.mapExtension(parsed_speakers, ".yaml→.webp", {
 				value: (speaker) => functions/og/speaker-card.js(speaker)
 			})
 		}
