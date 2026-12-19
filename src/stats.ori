@@ -65,7 +65,6 @@
 	(formatLabels) = { "in-person": "In person", hybrid: "Hybrid", virtual: "Virtual" }
 	(formatLabel) = (format) => formatLabels[format] ?? format
 
-	(percent) = (count, max) => Math.round((count / max) * 1000) / 10
 	(ranked) = (counts, limit) => Tree.take(
 		Tree.sort(
 			Tree.sort(counts),
@@ -78,7 +77,7 @@
 		(count, key) => ({
 			label: label(key)
 			count: count
-			percent: percent(count, max)
+			max: max
 		})
 	)
 
@@ -95,13 +94,13 @@
 	months: Tree.map(monthLabels, (label) => ({
 		label: label
 		count: monthCounts(label) ?? 0
-		percent: percent(monthCounts(label) ?? 0, monthMax)
+		max: monthMax
 	}))
 	formats: bars(formatCounts, Tree.size(formatCounts), formatLabel, formatMax)
 	lengths: Tree.map(lengthLabels, (label) => ({
 		label: label
 		count: lengthCounts(label) ?? 0
-		percent: percent(lengthCounts(label) ?? 0, lengthMax)
+		max: lengthMax
 	}))
 	tags: bars(tagCounts, 15, (key) => key, tagMax)
 }

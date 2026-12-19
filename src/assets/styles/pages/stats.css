@@ -69,18 +69,32 @@ main {
 		overflow-wrap: anywhere;
 	}
 
-	.track {
+	meter {
 		display: block;
+		inline-size: 100%;
 		block-size: 0.75rem;
+		border: none;
+		appearance: none;
 		background: color-mix(in srgb, grey 25%, transparent);
 		overflow: hidden;
-	}
 
-	.fill {
-		display: block;
-		block-size: 100%;
-		min-inline-size: 0.25rem;
-		background: var(--red);
+		&::-webkit-meter-bar {
+			block-size: 0.75rem;
+			border: none;
+			background: color-mix(in srgb, grey 25%, transparent);
+		}
+
+		&::-webkit-meter-optimum-value,
+		&::-webkit-meter-suboptimum-value,
+		&::-webkit-meter-even-less-good-value {
+			min-inline-size: 0.25rem;
+			background: var(--red);
+		}
+
+		&::-moz-meter-bar {
+			min-inline-size: 0.25rem;
+			background: var(--red);
+		}
 	}
 
 	.count {

@@ -46,7 +46,7 @@
 					${ Tree.map(stats.countries, (item) => `
 						<li>
 							<span class="label">${ item.label }</span>
-							<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+							<meter value="${ item.count }" max="${ item.max }" aria-label="${ item.label }"></meter>
 							<span class="count">${ item.count }</span>
 						</li>
 					`) }
@@ -58,7 +58,7 @@
 					${ Tree.map(stats.cities, (item) => `
 						<li>
 							<span class="label">${ item.label }</span>
-							<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+							<meter value="${ item.count }" max="${ item.max }" aria-label="${ item.label }"></meter>
 							<span class="count">${ item.count }</span>
 						</li>
 					`) }
@@ -73,7 +73,7 @@
 			${ Tree.map(stats.months, (item) => `
 				<li>
 					<span class="label">${ item.label }</span>
-					<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+					<meter value="${ item.count }" max="${ item.max }" aria-label="${ item.label }"></meter>
 					<span class="count">${ item.count }</span>
 				</li>
 			`) }
@@ -87,7 +87,7 @@
 				${ Tree.map(stats.formats, (item) => `
 					<li>
 						<span class="label">${ item.label }</span>
-						<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+						<meter value="${ item.count }" max="${ item.max }" aria-label="${ item.label }"></meter>
 						<span class="count">${ item.count }</span>
 					</li>
 				`) }
@@ -100,7 +100,7 @@
 				${ Tree.map(stats.lengths, (item) => `
 					<li>
 						<span class="label">${ item.label }</span>
-						<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+						<meter value="${ item.count }" max="${ item.max }" aria-label="${ item.label }"></meter>
 						<span class="count">${ item.count }</span>
 					</li>
 				`) }
@@ -114,7 +114,7 @@
 			${ Tree.map(stats.tags, (item) => `
 				<li>
 					<span class="label">${ item.label }</span>
-					<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+					<meter value="${ item.count }" max="${ item.max }" aria-label="${ item.label }"></meter>
 					<span class="count">${ item.count }</span>
 				</li>
 			`) }
