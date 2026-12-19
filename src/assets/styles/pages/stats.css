@@ -25,14 +25,14 @@ main {
 .overview {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr));
+	gap: 1rem;
+	column-rule: 2px solid grey;
+	column-rule-break: intersection;
+	column-rule-visibility-items: between;
 
 	> div {
 		padding: 1rem;
 		text-align: center;
-	}
-
-	> div + div {
-		border-inline-start: 2px solid grey;
 	}
 
 	dt {
