@@ -5,12 +5,14 @@
 	(parsed_speakers) = Tree.cache(Tree.map(speakers_data.ori, {
 		value: (speaker) => Origami.yamlParse(speaker)
 	}))
+	(stats) = stats.ori(parsed_conferences)
 	(page_meta) = {
 		index: pages/index.ori(conferences_data.ori, speakers_data.ori)
 		about: Origami.mdHtml(pages/about.ori.md)
 		docs: Origami.mdHtml(pages/docs.ori.md)
 		conferences: pages/conferences.ori(conferences_data.ori)
 		speakers: pages/speakers.ori(speakers_data.ori)
+		stats: pages/stats.ori(stats)
 	}
 	(collection_cards) = {
 		"index.html": {
@@ -33,6 +35,10 @@
 		"speakers.html": {
 			title: page_meta.speakers/og_title || page_meta.speakers/title
 			description: page_meta.speakers/og_description || page_meta.speakers/description
+		}
+		"stats.html": {
+			title: page_meta.stats/og_title || page_meta.stats/title
+			description: page_meta.stats/og_description || page_meta.stats/description
 		}
 	}
 	(og_cards) = Tree.deepMerge(
@@ -57,6 +63,7 @@
 	index.html = main_template.ori(page_meta.index)
 	about.html = main_template.ori(page_meta.about)
 	docs.html = main_template.ori(page_meta.docs)
+	stats.html = main_template.ori(page_meta.stats)
 
 	conferences/ = {
 		index.html = main_template.ori(page_meta.conferences)

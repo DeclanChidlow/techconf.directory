@@ -1,0 +1,107 @@
+(conferences) => {
+	(events) = Tree.flat(Tree.map(conferences, (conference, fileName) => Tree.map(conference.events, {
+		key: (event, year) => `${ fileName }::${ year }`
+	})))
+
+	(tagCounts) = Tree.map(
+		Tree.groupBy(conferences, (conference) => conference.tags),
+		(group) => Tree.size(group)
+	)
+	(countryCounts) = Tree.map(
+		Tree.groupBy(events, (event) => event.location?.country),
+		(group) => Tree.size(group)
+	)
+	(cityCounts) = Tree.map(
+		Tree.groupBy(events, (event) => event.location?.city),
+		(group) => Tree.size(group)
+	)
+	(formatCounts) = Tree.map(
+		Tree.groupBy(events, (event) => String(event.format ?? "").toLowerCase() || undefined),
+		(group) => Tree.size(group)
+	)
+
+	(monthLabels) = [
+		"January"
+		"February"
+		"March"
+		"April"
+		"May"
+		"June"
+		"July"
+		"August"
+		"September"
+		"October"
+		"November"
+		"December"
+	]
+	(monthCounts) = Tree.map(
+		Tree.groupBy(events, (event) => monthLabels[new Date(event.dates.start).getUTCMonth()]),
+		(group) => Tree.size(group)
+	)
+
+	(lengthLabels) = ["1 day", "2 days", "3 days", "4 days", "5 days", "6+ days"]
+	(days) = (event) => Math.max(
+		1,
+		Math.round(
+			(new Date(event.dates.end ?? event.dates.start) - new Date(event.dates.start)) / 86400000
+		) + 1
+	)
+	(lengthCounts) = Tree.map(
+		Tree.groupBy(events, (event) => days(event) >= 6
+			? "6+ days"
+			: `${ days(event) } day${ days(event) === 1 ? "" : "s" }`),
+		(group) => Tree.size(group)
+	)
+
+	(countryMax) = Math.max(1, ...Tree.values(countryCounts))
+	(cityMax) = Math.max(1, ...Tree.values(cityCounts))
+	(monthMax) = Math.max(1, ...Tree.values(monthCounts))
+	(formatMax) = Math.max(1, ...Tree.values(formatCounts))
+	(lengthMax) = Math.max(1, ...Tree.values(lengthCounts))
+	(tagMax) = Math.max(1, ...Tree.values(tagCounts))
+
+	(regionNames) = new Intl.DisplayNames(["en"], { type: "region" })
+	(countryLabel) = (code) => regionNames.of(String(code).toUpperCase())
+	(formatLabels) = { "in-person": "In person", hybrid: "Hybrid", virtual: "Virtual" }
+	(formatLabel) = (format) => formatLabels[format] ?? format
+
+	(percent) = (count, max) => Math.round((count / max) * 1000) / 10
+	(ranked) = (counts, limit) => Tree.take(
+		Tree.sort(
+			Tree.sort(counts),
+			{ sortKey: (count) => -count }
+		),
+		limit
+	)
+	(bars) = (counts, limit, label, max) => Tree.map(
+		ranked(counts, limit),
+		(count, key) => ({
+			label: label(key)
+			count: count
+			percent: percent(count, max)
+		})
+	)
+
+	totals: {
+		conferences: Tree.size(conferences)
+		events: Tree.size(events)
+		countries: Tree.size(countryCounts)
+		cities: Tree.size(cityCounts)
+		tags: Tree.size(tagCounts)
+	}
+
+	countries: bars(countryCounts, 10, countryLabel, countryMax)
+	cities: bars(cityCounts, 10, (key) => key, cityMax)
+	months: Tree.map(monthLabels, (label) => ({
+		label: label
+		count: monthCounts(label) ?? 0
+		percent: percent(monthCounts(label) ?? 0, monthMax)
+	}))
+	formats: bars(formatCounts, Tree.size(formatCounts), formatLabel, formatMax)
+	lengths: Tree.map(lengthLabels, (label) => ({
+		label: label
+		count: lengthCounts(label) ?? 0
+		percent: percent(lengthCounts(label) ?? 0, lengthMax)
+	}))
+	tags: bars(tagCounts, 15, (key) => key, tagMax)
+}

@@ -1,0 +1,124 @@
+(stats) => ({
+	title: "Conference Statistics"
+	description: "Statistics on the technology conferences listed in TechConf.Directory, including locations, timing, formats, and tags."
+	og_description: "Where and when conferences are held, and what they cover."
+	canonical: "/stats"
+	stylesheet: "pages/stats.css"
+	image: "/assets/og/stats.webp"
+
+	_body: `
+	<header>
+		<h1>Conference Statistics</h1>
+		<p>Across all ${ stats.totals.conferences } conferences and ${ stats.totals.events } events in the directory.</p>
+	</header>
+
+	<section aria-label="Overview">
+		<dl class="overview">
+			<div>
+				<dt>Conferences</dt>
+				<dd>${ stats.totals.conferences }</dd>
+			</div>
+			<div>
+				<dt>Events</dt>
+				<dd>${ stats.totals.events }</dd>
+			</div>
+			<div>
+				<dt>Countries</dt>
+				<dd>${ stats.totals.countries }</dd>
+			</div>
+			<div>
+				<dt>Cities</dt>
+				<dd>${ stats.totals.cities }</dd>
+			</div>
+			<div>
+				<dt>Tags</dt>
+				<dd>${ stats.totals.tags }</dd>
+			</div>
+		</dl>
+	</section>
+
+	<section>
+		<h2>Where Conferences Are Held</h2>
+		<div class="columns">
+			<div>
+				<h3>Top Countries</h3>
+				<ol class="bars">
+					${ Tree.map(stats.countries, (item) => `
+						<li>
+							<span class="label">${ item.label }</span>
+							<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+							<span class="count">${ item.count }</span>
+						</li>
+					`) }
+				</ol>
+			</div>
+			<div>
+				<h3>Top Cities</h3>
+				<ol class="bars">
+					${ Tree.map(stats.cities, (item) => `
+						<li>
+							<span class="label">${ item.label }</span>
+							<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+							<span class="count">${ item.count }</span>
+						</li>
+					`) }
+				</ol>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<h2>When Conferences Are Held</h2>
+		<ol class="bars">
+			${ Tree.map(stats.months, (item) => `
+				<li>
+					<span class="label">${ item.label }</span>
+					<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+					<span class="count">${ item.count }</span>
+				</li>
+			`) }
+		</ol>
+	</section>
+
+	<div class="columns">
+		<section>
+			<h2>Event Formats</h2>
+			<ol class="bars">
+				${ Tree.map(stats.formats, (item) => `
+					<li>
+						<span class="label">${ item.label }</span>
+						<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+						<span class="count">${ item.count }</span>
+					</li>
+				`) }
+			</ol>
+		</section>
+
+		<section>
+			<h2>Event Lengths</h2>
+			<ol class="bars">
+				${ Tree.map(stats.lengths, (item) => `
+					<li>
+						<span class="label">${ item.label }</span>
+						<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+						<span class="count">${ item.count }</span>
+					</li>
+				`) }
+			</ol>
+		</section>
+	</div>
+
+	<section>
+		<h2>Top Tags</h2>
+		<ol class="bars">
+			${ Tree.map(stats.tags, (item) => `
+				<li>
+					<span class="label">${ item.label }</span>
+					<span class="track" aria-hidden="true"><span class="fill" style="width: ${ item.percent }%"></span></span>
+					<span class="count">${ item.count }</span>
+				</li>
+			`) }
+		</ol>
+	</section>
+	`
+})

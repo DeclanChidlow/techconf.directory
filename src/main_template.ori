@@ -63,6 +63,7 @@
 		<nav>
 			<ul>
 				<li><a href="/conferences">Conferences</a></li>
+				<li><a href="/stats">Stats</a></li>
 				<!--<li><a href="/speakers">Speakers</a></li>-->
 				<li><a href="/docs">API Docs</a></li>
 				<li><a href="/about">About</a><wbr></li>
